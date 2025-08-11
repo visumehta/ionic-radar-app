@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Ionic Camera
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -9,12 +9,16 @@
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+      <ion-title size="large">Ionic Camera</ion-title>
     </ion-toolbar>
   </ion-header>
 
   <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <ion-button (click)="takePicture()">Take Picture</ion-button>
+    <div style="position: relative;">
+      <img [src]="imageSrc" *ngIf="imageSrc" #imageElement (load)="detectObjects()" />
+      <canvas #canvasElement style="position: absolute; top: 0; left: 0;"></canvas>
+    </div>
+    <app-radar [predictions]="predictions"></app-radar>
   </div>
 </ion-content>

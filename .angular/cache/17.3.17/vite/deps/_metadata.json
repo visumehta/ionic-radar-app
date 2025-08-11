@@ -1,0 +1,151 @@
+{
+  "hash": "0e471c3a",
+  "configHash": "6d15ace3",
+  "lockfileHash": "1c9a974a",
+  "browserHash": "c89d632d",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "788ecb9f",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "22bfcd92",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "1f0f48ba",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "4a020dde",
+      "needsInterop": false
+    },
+    "@capacitor/camera": {
+      "src": "../../../../../node_modules/@capacitor/camera/dist/esm/index.js",
+      "file": "@capacitor_camera.js",
+      "fileHash": "0c30cee7",
+      "needsInterop": false
+    },
+    "@ionic/angular/standalone": {
+      "src": "../../../../../node_modules/@ionic/angular/fesm2020/ionic-angular-standalone.mjs",
+      "file": "@ionic_angular_standalone.js",
+      "fileHash": "484b70df",
+      "needsInterop": false
+    },
+    "@tensorflow-models/coco-ssd": {
+      "src": "../../../../../node_modules/@tensorflow-models/coco-ssd/dist/coco-ssd.es2017.esm.min.js",
+      "file": "@tensorflow-models_coco-ssd.js",
+      "fileHash": "c99c78fd",
+      "needsInterop": true
+    },
+    "@tensorflow/tfjs": {
+      "src": "../../../../../node_modules/@tensorflow/tfjs/dist/index.js",
+      "file": "@tensorflow_tfjs.js",
+      "fileHash": "38833714",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "status-tap-FBAC4QZB": {
+      "file": "status-tap-FBAC4QZB.js"
+    },
+    "input-shims-PG5CIE4G": {
+      "file": "input-shims-PG5CIE4G.js"
+    },
+    "focus-visible-IEL7UNWH": {
+      "file": "focus-visible-IEL7UNWH.js"
+    },
+    "web-AT42IO2H": {
+      "file": "web-AT42IO2H.js"
+    },
+    "ios.transition-L4EJFKWV": {
+      "file": "ios__transition-L4EJFKWV.js"
+    },
+    "md.transition-KLMD4LHZ": {
+      "file": "md__transition-KLMD4LHZ.js"
+    },
+    "index3-KJOOJXRC": {
+      "file": "index3-KJOOJXRC.js"
+    },
+    "hardware-back-button-VJVTTEDG": {
+      "file": "hardware-back-button-VJVTTEDG.js"
+    },
+    "swipe-back-AEXCVVZ6": {
+      "file": "swipe-back-AEXCVVZ6.js"
+    },
+    "keyboard2-XKR3TMTP": {
+      "file": "keyboard2-XKR3TMTP.js"
+    },
+    "index9-FAVLLH3E": {
+      "file": "index9-FAVLLH3E.js"
+    },
+    "chunk-IHBGY7DS": {
+      "file": "chunk-IHBGY7DS.js"
+    },
+    "chunk-2UDHEVWA": {
+      "file": "chunk-2UDHEVWA.js"
+    },
+    "chunk-6O2H3FQF": {
+      "file": "chunk-6O2H3FQF.js"
+    },
+    "chunk-VOEYPESS": {
+      "file": "chunk-VOEYPESS.js"
+    },
+    "chunk-VVMFKC3G": {
+      "file": "chunk-VVMFKC3G.js"
+    },
+    "chunk-OJ6TLPC3": {
+      "file": "chunk-OJ6TLPC3.js"
+    },
+    "chunk-T54GEGID": {
+      "file": "chunk-T54GEGID.js"
+    },
+    "chunk-DS7TS65B": {
+      "file": "chunk-DS7TS65B.js"
+    },
+    "chunk-VIOVGAV2": {
+      "file": "chunk-VIOVGAV2.js"
+    },
+    "chunk-SNNZNKXU": {
+      "file": "chunk-SNNZNKXU.js"
+    },
+    "chunk-2BMECKLY": {
+      "file": "chunk-2BMECKLY.js"
+    },
+    "chunk-GAKCK4IL": {
+      "file": "chunk-GAKCK4IL.js"
+    },
+    "chunk-REPSWCQI": {
+      "file": "chunk-REPSWCQI.js"
+    },
+    "chunk-R3LVCYXH": {
+      "file": "chunk-R3LVCYXH.js"
+    },
+    "chunk-I2O7H4DU": {
+      "file": "chunk-I2O7H4DU.js"
+    },
+    "chunk-MTHOP2XV": {
+      "file": "chunk-MTHOP2XV.js"
+    },
+    "chunk-A5JURRAQ": {
+      "file": "chunk-A5JURRAQ.js"
+    },
+    "chunk-I3KAGEQW": {
+      "file": "chunk-I3KAGEQW.js"
+    },
+    "chunk-6GT4EKQN": {
+      "file": "chunk-6GT4EKQN.js"
+    },
+    "chunk-QXFS4N4X": {
+      "file": "chunk-QXFS4N4X.js"
+    }
+  }
+}

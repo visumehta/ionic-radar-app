@@ -1,2 +1,209 @@
-// For information on how to create your own theme, please see:
-// http://ionicframework.com/docs/theming/
+/* Ionic Variables and Theming
+------------------------------------------------------------------------------------------ */
+
+/* Import the base styles */
+@import "variables.scss";
+
+/* Theme variables */
+:root {
+  /**
+   * @prop --ion-color-primary: Color of the primary theme
+   * @prop --ion-color-primary-rgb: RGB value of the primary theme color
+   * @prop --ion-color-primary-contrast: Color of the primary theme contrast
+   * @prop --ion-color-primary-contrast-rgb: RGB value of the primary theme contrast color
+   * @prop --ion-color-primary-shade: Color of the primary theme shade
+   * @prop --ion-color-primary-tint: Color of the primary theme tint
+   */
+  --ion-color-primary: #3880ff;
+  --ion-color-primary-rgb: 56, 128, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #3171e0;
+  --ion-color-primary-tint: #4c8eff;
+
+  /**
+   * @prop --ion-color-secondary: Color of the secondary theme
+   * @prop --ion-color-secondary-rgb: RGB value of the secondary theme color
+   * @prop --ion-color-secondary-contrast: Color of the secondary theme contrast
+   * @prop --ion-color-secondary-contrast-rgb: RGB value of the secondary theme contrast color
+   * @prop --ion-color-secondary-shade: Color of the secondary theme shade
+   * @prop --ion-color-secondary-tint: Color of the secondary theme tint
+   */
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-secondary-rgb: 61, 194, 255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #36abe0;
+  --ion-color-secondary-tint: #50c8ff;
+
+  /**
+   * @prop --ion-color-tertiary: Color of the tertiary theme
+   * @prop --ion-color-tertiary-rgb: RGB value of the tertiary theme color
+   * @prop --ion-color-tertiary-contrast: Color of the tertiary theme contrast
+   * @prop --ion-color-tertiary-contrast-rgb: RGB value of the tertiary theme contrast color
+   * @prop --ion-color-tertiary-shade: Color of the tertiary theme shade
+   * @prop --ion-color-tertiary-tint: Color of the tertiary theme tint
+   */
+  --ion-color-tertiary: #5260ff;
+  --ion-color-tertiary-rgb: 82, 96, 255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #4854e0;
+  --ion-color-tertiary-tint: #6370ff;
+
+  /**
+   * @prop --ion-color-success: Color of the success theme
+   * @prop --ion-color-success-rgb: RGB value of the success theme color
+   * @prop --ion-color-success-contrast: Color of the success theme contrast
+   * @prop --ion-color-success-contrast-rgb: RGB value of the success theme contrast color
+   * @prop --ion-color-success-shade: Color of the success theme shade
+   * @prop --ion-color-success-tint: Color of the success theme tint
+   */
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /**
+   * @prop --ion-color-warning: Color of the warning theme
+   * @prop --ion-color-warning-rgb: RGB value of the warning theme color
+   * @prop --ion-color-warning-contrast: Color of the warning theme contrast
+   * @prop --ion-color-warning-contrast-rgb: RGB value of the warning theme contrast color
+   * @prop --ion-color-warning-shade: Color of the warning theme shade
+   * @prop --ion-color-warning-tint: Color of the warning theme tint
+   */
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /**
+   * @prop --ion-color-danger: Color of the danger theme
+   * @prop --ion-color-danger-rgb: RGB value of the danger theme color
+   * @prop --ion-color-danger-contrast: Color of the danger theme contrast
+   * @prop --ion-color-danger-contrast-rgb: RGB value of the danger theme contrast color
+   * @prop --ion-color-danger-shade: Color of the danger theme shade
+   * @prop --ion-color-danger-tint: Color of the danger theme tint
+   */
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235, 68, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  /**
+   * @prop --ion-color-light: Color of the light theme
+   * @prop --ion-color-light-rgb: RGB value of the light theme color
+   * @prop --ion-color-light-contrast: Color of the light theme contrast
+   * @prop --ion-color-light-contrast-rgb: RGB value of the light theme contrast color
+   * @prop --ion-color-light-shade: Color of the light theme shade
+   * @prop --ion-color-light-tint: Color of the light theme tint
+   */
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  /**
+   * @prop --ion-color-medium: Color of the medium theme
+   * @prop --ion-color-medium-rgb: RGB value of the medium theme color
+   * @prop --ion-color-medium-contrast: Color of the medium theme contrast
+   * @prop --ion-color-medium-contrast-rgb: RGB value of the medium theme contrast color
+   * @prop --ion-color-medium-shade: Color of the medium theme shade
+   * @prop --ion-color-medium-tint: Color of the medium theme tint
+   */
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /**
+   * @prop --ion-color-dark: Color of the dark theme
+   * @prop --ion-color-dark-rgb: RGB value of the dark theme color
+   * @prop --ion-color-dark-contrast: Color of the dark theme contrast
+   * @prop --ion-color-dark-contrast-rgb: RGB value of the dark theme contrast color
+   * @prop --ion-color-dark-shade: Color of the dark theme shade
+   * @prop --ion-color-dark-tint: Color of the dark theme tint
+   */
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+}
+
+/* Dark Mode */
+body.dark {
+  --ion-color-primary: #428cff;
+  --ion-color-primary-rgb: 66,140,255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #3a7be0;
+  --ion-color-primary-tint: #5598ff;
+
+  --ion-color-secondary: #50c8ff;
+  --ion-color-secondary-rgb: 80,200,255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255,255,255;
+  --ion-color-secondary-shade: #46b0e0;
+  --ion-color-secondary-tint: #62cdff;
+
+  --ion-color-tertiary: #6a64ff;
+  --ion-color-tertiary-rgb: 106,100,255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255,255,255;
+  --ion-color-tertiary-shade: #5d58e0;
+  --ion-color-tertiary-tint: #7974ff;
+
+  --ion-color-success: #2fdf75;
+  --ion-color-success-rgb: 47,223,117;
+  --ion-color-success-contrast: #000000;
+  --ion-color-success-contrast-rgb: 0,0,0;
+  --ion-color-success-shade: #29c467;
+  --ion-color-success-tint: #47e281;
+
+  --ion-color-warning: #ffd700;
+  --ion-color-warning-rgb: 255,215,0;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0,0,0;
+  --ion-color-warning-shade: #e0bd00;
+  --ion-color-warning-tint: #ffe01a;
+
+  --ion-color-danger: #ff4961;
+  --ion-color-danger-rgb: 255,73,97;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255,255,255;
+  --ion-color-danger-shade: #e04053;
+  --ion-color-danger-tint: #ff5b71;
+
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244,245,248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0,0,0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  --ion-color-medium: #989aa2;
+  --ion-color-medium-rgb: 152,154,162;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255,255,255;
+  --ion-color-medium-shade: #86888f;
+  --ion-color-medium-tint: #a2a4ab;
+
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34,36,40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255,255,255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+}

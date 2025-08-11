@@ -1,0 +1,5 @@
+<div class="radar-container">
+  <div class="radar-grid"></div>
+  <div class="radar-sweep"></div>
+  <div *ngFor="let blip of blips" class="radar-blip" [style.left]="blip.x + 'px'" [style.top]="blip.y + 'px'"></div>
+</div>
